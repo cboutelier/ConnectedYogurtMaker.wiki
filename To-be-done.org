@@ -4,3 +4,4 @@
 1. Allow configuration from MQTT
 1. Add Mqtt boolean in configuration
 1. Add Mqtt address in configuration
+1. Send remaining time frequently
